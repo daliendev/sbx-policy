@@ -249,6 +249,17 @@ answer aborts: removals are never approved by default.
 - `sbx-policy` does not implement cryptographic signatures, Git commit verification, or policy signing.
 - Docker Sandbox (`sbx`) is responsible for the actual network enforcement.
 
+## Claude Code skill
+
+[`skills/sbx-policy/SKILL.md`](skills/sbx-policy/SKILL.md) teaches Claude Code how to use
+`sbx-policy`. To make it available in every project, copy it into your personal skills:
+
+```bash
+mkdir -p ~/.claude/skills/sbx-policy
+curl -fsSL https://raw.githubusercontent.com/daliendev/sbx-policy/main/skills/sbx-policy/SKILL.md \
+  -o ~/.claude/skills/sbx-policy/SKILL.md
+```
+
 ## Development
 
 ```bash
